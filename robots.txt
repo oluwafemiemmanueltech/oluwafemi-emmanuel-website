@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://oluwafemi-emmanuel-80y.pages.dev/sitemap.xml
+Sitemap: https://oluwafemi-emmanuel-website.pages.dev/sitemap.xml
