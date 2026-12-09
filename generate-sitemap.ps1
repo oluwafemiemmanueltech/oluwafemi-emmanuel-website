@@ -19,6 +19,7 @@ if ($baseUri.Scheme -ne "https") {
 $pages = @(
     "",
     "services.html",
+    "roofing.html",
     "work.html",
     "work/websites.html",
     "work/applications.html",
